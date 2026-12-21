@@ -24,7 +24,8 @@ i care way too much about performance, memory usage and things behaving properly
 
 ## Projects
 
-- Berv
+- Zirvo
+- Druziko
 
 ## Interests
 
